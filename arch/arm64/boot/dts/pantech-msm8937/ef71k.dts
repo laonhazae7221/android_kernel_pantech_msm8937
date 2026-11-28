@@ -1,0 +1,21 @@
+// SPDX-License-Identifier: GPL-2.0-only
+/*
+ * Pantech VEGA IRON 2 for KT (EF71K / IM-100K)
+ *
+ * Same hardware as the EF71S; the bootloader reports board id 216 (0xd8).
+ */
+
+/dts-v1/;
+
+#include "qcom/msm8937.dtsi"
+#include "qcom/msm8937-pmi8950-mtp.dtsi"
+
+#include "ef71/ef71.dtsi"
+
+/ {
+	model = "Pantech, Inc. EF71K from MSM8937-PMI8950 MTP";
+	compatible = "qcom,msm8937-mtp", "qcom,msm8937", "qcom,mtp",
+		     "pantech,ef71k";
+	qcom,board-id = <216 0>;
+	qcom,pmic-id = <0x10019 0x010011 0x0 0x0>;
+};
